@@ -2,82 +2,68 @@
 
 # Syed Nazeer
 
-**Software Engineering · Full-Stack Development · Applied AI**
+**Software Engineering · Computer Vision · Full-Stack Development**
 
-B.Tech in Computer Science & Engineering · Hindustan Institute of Technology & Science, Chennai · Class of 2029
+Computer Science & Engineering undergraduate at Hindustan Institute of Technology & Science, Chennai · Expected graduation: 2029
 
-*Building useful software, learning the fundamentals, and improving through real projects.*
-
-<p>
-  <a href="https://github.com/Syed-Nazeer-07?tab=repositories"><img src="https://img.shields.io/badge/Explore_Projects-2563EB?style=flat-square&logo=github&logoColor=white" alt="Explore projects" /></a>
-  <a href="mailto:syednazeerofficial2007@gmail.com"><img src="https://img.shields.io/badge/Get_in_Touch-0F172A?style=flat-square&logo=gmail&logoColor=white" alt="Contact by email" /></a>
-</p>
+*Building practical software, exploring how systems work, and getting better at engineering them.*
 
 </div>
 
----
+## About
 
-### 👋 About me
+I build projects across **web applications, backend systems, applied computer vision, and desktop software**. I enjoy working on the engineering behind a product—from data models and APIs to inference pipelines, automation, testing, and the user experience.
 
-I'm a computer science undergraduate who enjoys turning ideas into working applications. My projects span **full-stack web development, backend systems, computer vision, and desktop automation**.
+Currently focused on strengthening my **computer science fundamentals, data structures and algorithms, Python, and Java**, while building and improving real-world projects.
 
+## Selected projects
 
-### 🚀 Featured projects
+### [VisionGuard](https://github.com/Syed-Nazeer-07/VisionGuard) — Traffic video analysis
 
-#### [Finora](https://github.com/Syed-Nazeer-07/Finora) · Personal finance platform
-A full-stack app for tracking **transactions, budgets, savings goals, investments, and financial insights**. Built as my **CS50x final project**, with account-based data management and a PostgreSQL backend.
+Browser-based vehicle detection and tracking using **YOLO11s and ONNX Runtime Web**, with session history, analytics, review workflows, and report exports. Speed outputs are experimental optical estimates, **not calibrated road-speed measurements**.
 
-`Python` · `Flask` · `PostgreSQL` · `SQLAlchemy` · `Tailwind CSS`
+`React` · `TypeScript` · `YOLO11s` · `ONNX Runtime Web`
 
-[Source code](https://github.com/Syed-Nazeer-07/Finora) · [Live application](https://finora-syed-nazeer-ss-projects.vercel.app)
+[Source](https://github.com/Syed-Nazeer-07/VisionGuard) · [Live application](https://visionguard.syednazeerofficial2007.workers.dev/)
 
----
+### [Companio](https://github.com/Syed-Nazeer-07/companio) — Windows desktop companion
 
-#### [VisionGuard](https://github.com/Syed-Nazeer-07/VisionGuard) · Computer vision for traffic video
-A traffic video analysis application combining **browser-based vehicle detection, persistent tracking, session analytics, and incident review**. Includes experimental speed estimates and an optional Python backend; real-world accuracy is still being validated.
+An **Electron desktop application** with animated companions, voice and text commands, desktop and browser actions, and optional local AI functionality. Distributed as an **active preview**, not a signed production release.
 
-`React` · `TypeScript` · `YOLO11` · `ONNX Runtime` · `FastAPI`
+`Electron` · `React` · `TypeScript` · `Windows automation`
 
-[Source code](https://github.com/Syed-Nazeer-07/VisionGuard)
+[Source](https://github.com/Syed-Nazeer-07/companio) · [Website](https://companio7.vercel.app/) · [Preview releases](https://github.com/Syed-Nazeer-07/companio/releases)
 
----
+### [CollectDesk](https://github.com/Syed-Nazeer-07/CollectDesk) — Collections operations platform
 
-#### [Companio](https://github.com/Syed-Nazeer-07/companio) · Animated Windows desktop assistant
-An **Electron-based desktop companion** with customizable characters, a floating overlay, voice/text input, and supported Windows and browser actions. Built-in commands work without a paid AI API key. **Active prototype.**
+A **role-based, full-stack workflow application** for case intake, review and assignment, activity tracking, and receipt verification. Includes API validation, access controls, and automated checks. Currently a **sample-data MVP**, not a production financial service.
 
-`Electron` · `React` · `TypeScript` · `Windows Automation`
+`Next.js` · `Express` · `MongoDB` · `Docker`
 
-[Source code](https://github.com/Syed-Nazeer-07/companio)
+[Source](https://github.com/Syed-Nazeer-07/CollectDesk) · [Hosted preview](https://collectdesk.onrender.com/)
 
----
+### [WeatherGPT — SIH 2026](https://github.com/NIRANJAN-R062007/WeatherGPT_SIH2026) — Weather and climate intelligence
 
-#### [WeatherGPT — SIH 2026](https://github.com/NIRANJAN-R062007/WeatherGPT_SIH2026) · Weather and climate intelligence
-A collaborative **Smart India Hackathon 2026** project integrating weather and climate data. Contributed **GDACS cyclone ingestion** and **Open-Meteo / ERA5 historical climate integration**, including validation, fallbacks, and tests.
+A collaborative Smart India Hackathon project integrating weather, climate, and disaster-related data. My contributions include **GDACS cyclone ingestion** and **Open-Meteo / ERA5 historical climate data integration**, with validation and fallback handling.
 
 [Team repository](https://github.com/NIRANJAN-R062007/WeatherGPT_SIH2026)
 
----
+### [Finora](https://github.com/Syed-Nazeer-07/Finora) — Personal finance management
 
-### 🛠️ Technologies I've worked with
+A **full-stack finance tracking and planning application** built as my **Harvard CS50x final project** and expanded with account-based transactions, budgets, savings goals, investment records, and financial reporting.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,c,react,nextjs,tailwind,flask,nodejs,postgres,mongodb,git&perline=12" alt="Python, JavaScript, TypeScript, C, React, Next.js, Tailwind CSS, Flask, Node.js, PostgreSQL, MongoDB, Git" />
-</p>
+`Python` · `Flask` · `PostgreSQL` · `SQLAlchemy` · `JavaScript`
 
-| Area | Tools & technologies |
+[Source](https://github.com/Syed-Nazeer-07/Finora) · [Live application](https://finora-syed-nazeer-ss-projects.vercel.app/)
+
+## Technologies
+
+| Area | Technologies |
 | --- | --- |
 | **Languages** | Python, JavaScript, TypeScript, C, SQL |
-| **Web & APIs** | React, Next.js, Flask, FastAPI, Node.js, Express, Tailwind CSS |
-| **Data** | PostgreSQL, MongoDB, SQLite, SQLAlchemy |
-| **AI & vision** | YOLO, ONNX Runtime, OpenCV, external AI APIs |
-| **Development** | Git, GitHub, Pytest, Vite, Vercel |
+| **Frontend** | React, Next.js, HTML, CSS, Tailwind CSS |
+| **Backend & data** | Flask, Node.js, Express, PostgreSQL, MongoDB, SQLite, SQLAlchemy |
+| **Computer vision** | YOLO, ONNX Runtime Web |
+| **Desktop & tooling** | Electron, Git, GitHub Actions, Docker, Pytest, Vitest |
 
----
-
-<div align="center">
-
-**Build with curiosity. Engineer with care. Keep improving.**
-
-
-
-</div>
+**Currently learning:** Java and deeper data structures, algorithms, and software engineering fundamentals.
