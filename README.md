@@ -42,15 +42,6 @@ A traffic video analysis application combining **browser-based vehicle detection
 
 ---
 
-#### [Companio](https://github.com/Syed-Nazeer-07/companio) · Animated Windows desktop assistant
-An **Electron-based desktop companion** with customizable characters, a floating overlay, voice/text input, and supported Windows and browser actions. Built-in commands work without a paid AI API key. **Active prototype.**
-
-`Electron` · `React` · `TypeScript` · `Windows Automation`
-
-[Source code](https://github.com/Syed-Nazeer-07/companio)
-
----
-
 #### [WeatherGPT — SIH 2026](https://github.com/NIRANJAN-R062007/WeatherGPT_SIH2026) · Weather and climate intelligence
 A collaborative **Smart India Hackathon 2026** project integrating weather and climate data. Contributed **GDACS cyclone ingestion** and **Open-Meteo / ERA5 historical climate integration**, including validation, fallbacks, and tests.
 
