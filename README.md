@@ -1,74 +1,46 @@
 <div align="center">
 
-# Syed Nazeer
+<img src="assets/banner.svg" width="100%" alt="Syed Nazeer: full-stack, applied AI and desktop automation" />
 
-**Software Engineering · Full-Stack Development · Applied AI**
+**Second-year B.Tech CSE student at HITS, Chennai · Class of 2029**<br/>
+I build working software across web, computer vision and the Windows desktop.<br/>
+Open to software engineering internships.
 
-B.Tech in Computer Science & Engineering · Hindustan Institute of Technology & Science, Chennai · Class of 2029
-
-*Building useful software, learning the fundamentals, and improving through real projects.*
-
-<p>
-  <a href="https://github.com/Syed-Nazeer-07?tab=repositories"><img src="https://img.shields.io/badge/Explore_Projects-2563EB?style=flat-square&logo=github&logoColor=white" alt="Explore projects" /></a>
-  <a href="mailto:syednazeerofficial2007@gmail.com"><img src="https://img.shields.io/badge/Get_in_Touch-0F172A?style=flat-square&logo=gmail&logoColor=white" alt="Contact by email" /></a>
-</p>
+<a href="mailto:syednazeerofficial2007@gmail.com"><img src="https://img.shields.io/badge/Email_me-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+<a href="https://github.com/Syed-Nazeer-07?tab=repositories"><img src="https://img.shields.io/badge/All_projects-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="All projects" /></a>
 
 </div>
 
----
+## Featured work
 
-### 👋 About me
+### 🖥️ [Companio](https://github.com/Syed-Nazeer-07/companio): AI companion for Windows
+A floating desktop overlay that takes voice or typed requests and runs supported actions across apps and the browser. Built-in commands work offline, and local or cloud models are optional. Currently in preview.
 
-I'm a computer science undergraduate who enjoys turning ideas into working applications. My projects span **full-stack web development, backend systems, computer vision, and desktop automation**.
+`Electron` `React` `TypeScript` `Whisper` `Playwright`
 
+[**Website**](https://companio7.vercel.app) · [**Releases**](https://github.com/Syed-Nazeer-07/companio/releases) · [**Code**](https://github.com/Syed-Nazeer-07/companio)
 
-### 🚀 Featured projects
+### 🚦 [VisionGuard](https://github.com/Syed-Nazeer-07/VisionGuard): traffic video analytics
+Vehicle detection and tracking in the browser, with session analytics and incident review. Speed estimates are experimental and real-world accuracy is still being validated.
 
-#### [Finora](https://github.com/Syed-Nazeer-07/Finora) · Personal finance platform
-A full-stack app for tracking **transactions, budgets, savings goals, investments, and financial insights**. Built as my **CS50x final project**, with account-based data management and a PostgreSQL backend.
+`React` `TypeScript` `YOLO11` `ONNX Runtime` `FastAPI`
 
-`Python` · `Flask` · `PostgreSQL` · `SQLAlchemy` · `Tailwind CSS`
+[**Code**](https://github.com/Syed-Nazeer-07/VisionGuard)
 
-[Source code](https://github.com/Syed-Nazeer-07/Finora) · [Live application](https://finora-syed-nazeer-ss-projects.vercel.app)
+### 💰 [Finora](https://github.com/Syed-Nazeer-07/Finora): personal finance tracker
+Transactions, budgets, savings goals and investments in one place. My CS50x final project.
 
----
+`Python` `Flask` `PostgreSQL` `SQLAlchemy` `Tailwind CSS`
 
-#### [VisionGuard](https://github.com/Syed-Nazeer-07/VisionGuard) · Computer vision for traffic video
-A traffic video analysis application combining **browser-based vehicle detection, persistent tracking, session analytics, and incident review**. Includes experimental speed estimates and an optional Python backend; real-world accuracy is still being validated.
+[**Live app**](https://finora-syed-nazeer-ss-projects.vercel.app) · [**Code**](https://github.com/Syed-Nazeer-07/Finora)
 
-`React` · `TypeScript` · `YOLO11` · `ONNX Runtime` · `FastAPI`
+### 🌦️ [WeatherGPT](https://github.com/NIRANJAN-R062007/WeatherGPT_SIH2026): Smart India Hackathon 2026
+Team project for weather and climate data. **My part:** GDACS cyclone ingestion and Open-Meteo / ERA5 historical data integration, with validation, fallbacks and tests.
 
-[Source code](https://github.com/Syed-Nazeer-07/VisionGuard)
+[**Team repo**](https://github.com/NIRANJAN-R062007/WeatherGPT_SIH2026)
 
----
-
-#### [WeatherGPT — SIH 2026](https://github.com/NIRANJAN-R062007/WeatherGPT_SIH2026) · Weather and climate intelligence
-A collaborative **Smart India Hackathon 2026** project integrating weather and climate data. Contributed **GDACS cyclone ingestion** and **Open-Meteo / ERA5 historical climate integration**, including validation, fallbacks, and tests.
-
-[Team repository](https://github.com/NIRANJAN-R062007/WeatherGPT_SIH2026)
-
----
-
-### 🛠️ Technologies I've worked with
+## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,c,react,nextjs,tailwind,flask,nodejs,postgres,mongodb,git&perline=12" alt="Python, JavaScript, TypeScript, C, React, Next.js, Tailwind CSS, Flask, Node.js, PostgreSQL, MongoDB, Git" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,c,react,nextjs,electron,tailwind,nodejs,express,flask,fastapi,postgres,mongodb,sqlite,opencv,git,vercel&perline=9" alt="Python, TypeScript, JavaScript, C, React, Next.js, Electron, Tailwind CSS, Node.js, Express, Flask, FastAPI, PostgreSQL, MongoDB, SQLite, OpenCV, Git, Vercel" />
 </p>
-
-| Area | Tools & technologies |
-| --- | --- |
-| **Languages** | Python, JavaScript, TypeScript, C, SQL |
-| **Web & APIs** | React, Next.js, Flask, FastAPI, Node.js, Express, Tailwind CSS |
-| **Data** | PostgreSQL, MongoDB, SQLite, SQLAlchemy |
-| **AI & vision** | YOLO, ONNX Runtime, OpenCV, external AI APIs |
-| **Development** | Git, GitHub, Pytest, Vite, Vercel |
-
----
-
-<div align="center">
-
-**Build with curiosity. Engineer with care. Keep improving.**
-
-
-
-</div>
