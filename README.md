@@ -14,13 +14,6 @@ Open to software engineering internships.
 
 ## Featured work
 
-### [Companio](https://github.com/Syed-Nazeer-07/companio): AI companion for Windows
-A floating desktop overlay that takes voice or typed requests and runs supported actions across apps and the browser. Built-in commands work offline, and local or cloud models are optional. Currently in preview.
-
-`Electron` `React` `TypeScript` `Whisper` `Playwright`
-
-[**Website**](https://companio7.vercel.app) · [**Releases**](https://github.com/Syed-Nazeer-07/companio/releases) · [**Code**](https://github.com/Syed-Nazeer-07/companio)
-
 ### [VisionGuard](https://github.com/Syed-Nazeer-07/VisionGuard): traffic video analytics
 Vehicle detection and tracking in the browser, with session analytics and incident review. Speed estimates are experimental and real-world accuracy is still being validated.
 
